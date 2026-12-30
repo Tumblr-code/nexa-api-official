@@ -10,6 +10,18 @@
 - **域名与网络**：准备 1 个已将 `A` / `AAAA` 记录解析至服务器公网 IP 的域名，防火墙放行 TCP `80` / `443` 端口（首次激活与更换域名回拨验证期间请勿开启 CDN 质询拦截）。
 - **容器环境**：Docker 与 Docker Compose v2（如尚未安装，`install.sh` 会自动检测引导安装）。
 
+### 1.1 推荐服务器与海外 AI 原生网络（NodeMach）
+
+若您尚未准备用于部署 `nexa-api-commercial` 的免备案海外服务器，或需要高纯净度海外原生住宅 IP 降低上游 API 号池与 AI 订阅风控率，推荐直接使用 **[NodeMach 官方云服务器与住宅 IP 基础设施](https://www.nodemach.com/welcome?vcd=3a52ba6d)**：
+
+[![NodeMach - CN2 GIA 云服务器 & 美国原生住宅 IP](https://img.shields.io/badge/NodeMach-CN2%20GIA%20%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%20%26%20%E7%BE%8E%E5%9B%BD%E5%8E%9F%E7%94%9F%E4%BD%8F%E5%AE%85%20IP-1D1D1F?style=flat-square)](https://www.nodemach.com/welcome?vcd=3a52ba6d)
+[![限时码 NEWYEAR2027 (至 2027-02-01) - 叠加 6.4 折 · 常驻年付 8 折](https://img.shields.io/badge/%E9%99%90%E6%97%B6%E7%A0%81%20NEWYEAR2027%20%28%E8%87%B3%202027--02--01%29-%E5%8F%A0%E5%8A%A0%206.4%20%E6%8A%98%20%C2%B7%20%E5%B8%B8%E9%A9%BB%E5%B9%B4%E4%BB%98%208%20%E6%8A%98-248A3D?style=flat-square)](https://www.nodemach.com/welcome?vcd=3a52ba6d)
+
+- **CN2 GIA 精品云服务器（Cloud VPS）**：美国加州 Fremont 等机房、独立 KVM 虚拟化 + NVMe 全闪存储、**1Gbps 独享带宽**、Windows / Linux 系统任选，付款秒级自动开通，免备案开箱部署 `nexa-api-commercial` 商业网关、无限画布与 24h AI Agent，[前往查看 CN2 GIA 方案 →](https://www.nodemach.com/welcome?vcd=3a52ba6d)。
+- **美国原生住宅 IP（真实住宅宽带 IP）**：美国自有房产真实 ISP 住宅宽带 IP，提供住宅代理、住宅 IP 云服务器与 Mac mini 物理机形态，大幅降低 ChatGPT / Claude / Gemini / Grok 订阅充值与 API 号池直连风控率，[前往选购原生住宅 IP →](https://www.nodemach.com/welcome?vcd=3a52ba6d)。
+- **长期常驻权益**：支持支付宝与 USDT 支付，年付常驻享 **8 折**（如 `CN2 GIA Lite` 年付 **`$95.90`**）、两年付 **7.5 折**，**TRC20 USDT** 足额到账自动返现 **5%**。
+- **限时折上折活动（有效期至 2027-02-01）**：结账输入 2027 新年 8 折优惠码 **`NEWYEAR2027`**，与年付 8 折叠加直享 **6.4 折**（两年付叠加 **6 折**，CN2 GIA / 云服务器 / 住宅代理全场通用；`CN2 GIA Lite` 年付小计 `$95.90` 再减 `-$19.18`，折后实付 **`$76.72/年`**；*注：活动期满后自动恢复官网常驻年付 8 折及当期最新优惠*）。
+
 ---
 
 ## 二、一键安装与供应链离线验签

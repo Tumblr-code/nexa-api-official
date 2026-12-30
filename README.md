@@ -2,29 +2,51 @@
 
 # Nexa API
 
-**企业级多模型 AI API 网关 · 官方在线云网关（`v1.0.225`）& 商业私有化独立部署版（`v1.0.223`）**
+**企业级多模型 AI API 网关 · 官方在线云网关 & 商业私有化独立部署版（`v1.0.231`）**
 
 *One Unified API Key for Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen & 4K Image Generation*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.225-1D1D1F?style=flat-square)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Release-v1.0.231-1D1D1F?style=flat-square)](./CHANGELOG.md)
 [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn)
 [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn)
 [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
 
-[在线控制台](https://sub.nexastore.cn) · [模型广场与倍率](https://sub.nexastore.cn/model-plaza) · [无限画布](https://canvas.nexastore.cn) · [体验卡与商业授权](https://nexastore.cn) · [Nexa 品牌生态](#二nexa-品牌产品生态矩阵nexa-product-ecosystem) · [私有化部署手册](./docs/SELF_HOSTED_GUIDE.md) · [更新日志与预告](./CHANGELOG.md) · [反馈与建议](https://github.com/Tumblr-code/nexa-api-official/issues)
+[Nexa 旗下产品](#一nexa-旗下产品与官方服务总览nexa-product-ecosystem) · [在线控制台](https://sub.nexastore.cn) · [模型广场与倍率](https://sub.nexastore.cn/model-plaza) · [无限画布](https://canvas.nexastore.cn) · [体验卡与商业授权](https://nexastore.cn) · [私有化部署手册](./docs/SELF_HOSTED_GUIDE.md) · [更新日志与预告](./CHANGELOG.md) · [反馈与建议](https://github.com/Tumblr-code/nexa-api-official/issues)
 
 </div>
 
 ---
 
-> **重要说明**：本仓库为 **Nexa API 官方公开产品门面与文档发布仓库（Public Showcase & Release Hub）**，用于集中提供产品功能全景、Nexa 品牌生态矩阵、真实操作画面、体验卡活动说明、客户侧私有化部署手册、公开 Ed25519 供应链校验清单、版本更新记录与 Issues 反馈入口，**不包含任何前后端核心业务源码**。
+> **重要说明**：本仓库为 **Nexa API 官方公开产品门面与文档发布仓库（Public Showcase & Release Hub）**，用于集中提供 Nexa 旗下官方产品总览、Nexa API 功能全景、真实操作画面、体验卡活动说明、客户侧私有化部署手册、公开 Ed25519 供应链校验清单、版本更新记录与 Issues 反馈入口，**不包含任何前后端核心业务源码**。
 >
-> **当前发行基线**：官方在线云网关 **[sub.nexastore.cn](https://sub.nexastore.cn)** 运行 **`v1.0.225`**；商业私有化授权独立部署版（`nexa-api-commercial`）稳定版为 **`v1.0.223`**，双线同源持续热更。
+> **当前发行基线**：官方在线云网关 **[sub.nexastore.cn](https://sub.nexastore.cn)** 与商业私有化授权独立部署版（`nexa-api-commercial`）当前稳定基线均为 **`v1.0.231`**，双线同源持续热更。
 
 ---
 
-## 最新更新与核心发布亮点（`v1.0.225` / 商业版 `v1.0.223`）
+## 一、Nexa 旗下产品与官方服务总览（Nexa Product Ecosystem）
 
+**Nexa** 围绕面向开发者与终端用户的「多模型算力调度 → 官方数字商城 → 多模态视觉创作 → AI 会员直充兑换」构建了四大在营面向客户品牌业务线，统一遵循纯正 Apple 石墨无彩色设计语言与账号/算力协同底座：
+
+| 品牌产品 | 官方入口 | 核心定位与关键能力 |
+|---|---|---|
+| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新 **`v1.0.231`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
+| **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
+| **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
+| **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充、xAI Grok 直充与 Telegram Premium 兑换（GiftPass），提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
+
+---
+
+## 最新更新与核心发布亮点（v1.0.231）
+
+- **API Key 级倍率上限保护盾（`max_rate_multiplier`）& 模型广场透明原价展示**（`v1.0.227`）：
+  - 用户创建或批量编辑 API Key 时可自由设定实时倍率上限，网关在 HTTP（OpenAI / Anthropic / Gemini）、Responses WebSocket 逐帧与生图控制面纯内存零上游请求拦截超限调用，直接返回 `HTTP 403`（`price_cap_exceeded`）实现零误扣并防止客户端盲目重试；
+  - 模型广场与目录全面透明化：原样展示官方 1x 基准单价，卡片与比价表对临时溢价模型显式标出琥珀铜实际有效倍率，新增「隐藏溢价模型」开关并默认将低价非溢价模型优先排序。
+- **利润垫稳价 / 阶梯加价、单模型溢价自动隐藏 & 多渠道出站 Webhook 告警**（`v1.0.227`）：
+  - 商业站与主站自动跟价定价引擎（`nexa_group_auto_rate`）新增 **「利润垫稳价」**（目标固定售价 + 成本击穿红线防倒挂自动上浮）与 **「阶梯加价」**（按成本分段设置倍数/加点，100% 兼容旧规则）；
+  - 新增 **「单模型溢价自动隐藏」**（超出整组倍率 `N` 倍运行时无锁自动摘除、跌破 `0.9N` 滞回自动恢复，绝不污染手工白名单）以及通用 / 飞书 / 钉钉 / 企业微信 / Telegram / Bark 出站 Webhook 告警服务。
+- **全协议流式容错、0 用量断流零误扣加固 & 运营/账单语义隔离**（`v1.0.231`）：
+  - 全面加固 OpenAI / Anthropic / Gemini / Grok / Responses WebSocket / 流式生图在 0 用量断流与客户端提前取消下的零误扣保护，按次计费渠道绝不对无输出失败请求误扣全款，客户端响应头未提交前取消统一返回 `499`；
+  - Anthropic 透传流支持首帧前读错误自动切号与半截 SSE 帧边界保护，中途收到上游报错完整保留已观测用量与真实状态码（如 `529`），确定性客户端 `400` 不再盲目跨号重试；大盘运维成功率与用户消费明细严格排除内部断流占位行，分组健康探针全面补齐并发互斥锁与全冷却假绿灯防护。
 - **Nexa Spatial OS 空间桌面 & 1:1 高清厂商水平泳道拓扑**：
   - 全站升级为纯粹无侧栏空间桌面 OS：顶部精简系统状态栏 + 底部 Apple Liquid Glass 悬浮程序坞 Dock，统一全局快捷键 **`⌘K` 超级命令台** 与 **`⌘J` AI 运维副驾驶**（支持自然语言建钥、批量调度治理与 Human-in-the-Loop Diff 确认卡）；
   - 供给工作台升级「平台与线路 / 域名供应商 / 1:1 高清厂商水平泳道拓扑」三主视图，正交精密石墨导轨默认全链路流光脉冲、悬停聚焦上下游追光，并集成光学点阵舞台与实时遥测 HUD。
@@ -52,7 +74,7 @@
 
 ---
 
-## 一、Nexa API 是什么？核心作用
+## 二、Nexa API 是什么？核心作用
 
 **Nexa API** 是独立研发的高并发企业级 AI 模型聚合网关与多租户分发平台。无论是个人开发者日常使用 AI 编程与多模态工具，还是团队与站长搭建独立对外运营的 AI API 服务，都能获得稳定、透明、低门槛的一站式体验：
 
@@ -75,19 +97,6 @@
 | **直清支付与免密钥直通** | 6 大免抽成/直清支付通道 + 商业版官方渠道免密钥直通 & 主站余额双向实时互转 + Google/GitHub OAuth2 一键登录 | 依赖高抽成通道，多上游采购与对账繁琐，缺少开箱即用的免密钥算力直连体系 |
 | **空间桌面与内置画布** | 纯正 Apple SwiftUI 石墨无彩色 **Nexa Spatial OS** + `⌘K` 命令台 + `⌘J` AI 副驾驶 + 1:1 高清泳道拓扑 + 内置三存储引擎 AI 无限画布 | 前端模板陈旧、多上游链路缺乏可视化拓扑治理，无内置多模态画布与多存储引擎 |
 | **零信任热更与高自由度授权** | 零 `docker.sock` 挂载、Ed25519 强验签、网页 TOTP 一键升级与自动备份回滚、蜜罐防御与分权密钥；**¥29.9/月** 支持不限次重装与秒换域名 | 多依赖手工停服更新，缺乏供应链签名校验、原子带库回滚与细粒度安全隔离 |
-
----
-
-## 二、Nexa 品牌产品生态矩阵（Nexa Product Ecosystem）
-
-**Nexa** 围绕面向开发者与终端用户的「多模型算力调度 → 官方数字商城 → 多模态视觉创作 → AI 会员直充兑换」构建了四大在营面向客户产品矩阵，统一遵循纯正 Apple 石墨无彩色设计语言与账号/算力协同底座：
-
-| 品牌产品 | 官方入口 | 核心定位与关键能力 |
-|---|---|---|
-| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关最新 `v1.0.225`、商业私有化独立部署版最新 `v1.0.223`，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明倍率）、高可用动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
-| **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
-| **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
-| **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充、xAI Grok 直充与 Telegram Premium 兑换（GiftPass），提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 ---
 
@@ -196,6 +205,22 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
    └─ .updater.sock ──► 宿主机 nexa-updater.service (Ed25519 离线验签 · 自动备份与平滑切换)
 ```
 
+### 私有化部署与海外 AI 专线推荐服务器（NodeMach）
+
+面向准备独立部署 `nexa-api-commercial` 商业网关、搭建 24 小时海外 AI Agent 或需要高纯净度海外直连线路的站长与开发者，推荐采用 **[NodeMach 官方高可用云基础设施](https://www.nodemach.com/welcome?vcd=3a52ba6d)**：
+
+[![NodeMach - CN2 GIA 云服务器 & 美国原生住宅 IP](https://img.shields.io/badge/NodeMach-CN2%20GIA%20%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%20%26%20%E7%BE%8E%E5%9B%BD%E5%8E%9F%E7%94%9F%E4%BD%8F%E5%AE%85%20IP-1D1D1F?style=flat-square)](https://www.nodemach.com/welcome?vcd=3a52ba6d)
+[![限时码 NEWYEAR2027 (至 2027-02-01) - 叠加 6.4 折 · 常驻年付 8 折](https://img.shields.io/badge/%E9%99%90%E6%97%B6%E7%A0%81%20NEWYEAR2027%20%28%E8%87%B3%202027--02--01%29-%E5%8F%A0%E5%8A%A0%206.4%20%E6%8A%98%20%C2%B7%20%E5%B8%B8%E9%A9%BB%E5%B9%B4%E4%BB%98%208%20%E6%8A%98-248A3D?style=flat-square)](https://www.nodemach.com/welcome?vcd=3a52ba6d)
+
+- **硬件与交付底座**：全系采用独立 **KVM 虚拟化** 与 **NVMe 全闪存储**，**Windows / Linux** 系统任选，付款后秒级自动开通，支持 **支付宝** 与 **USDT** 支付。
+- **长期常驻权益**：年付常驻享 **8 折**（如 `CN2 GIA Lite` 年付 **`$95.90`**）、两年付 **7.5 折**，**TRC20 USDT** 足额到账自动返现 **5%**。
+- **限时折上折活动（有效期至 2027-02-01）**：结账输入 2027 新年 8 折优惠码 **`NEWYEAR2027`**，与年付 8 折叠加直享 **6.4 折**（两年付叠加 **6 折**，CN2 GIA / 云服务器 / 住宅代理全场通用；`CN2 GIA Lite` 年付小计 `$95.90` 再减 `-$19.18`，折后实付仅 **`$76.72/年`**；*注：活动期满后自动恢复官网常驻年付 8 折及当期最新优惠*）。
+
+| 推荐方案 | 核心规格与典型用途 | 直达入口 |
+|---|---|---|
+| **CN2 GIA 精品云服务器（Cloud VPS）** | 美国加州 Fremont 等优质机房、**1Gbps 独享带宽**、低延迟直连免备案，开箱即部署 `nexa-api-commercial` 商业网关、无限画布与 24h AI Agent。 | [前往选购 CN2 GIA 云服务器 →](https://www.nodemach.com/welcome?vcd=3a52ba6d) |
+| **美国原生住宅 IP（真实住宅宽带 IP）** | 美国自有房产原生 ISP 住宅宽带 IP（覆盖住宅代理 / 住宅 IP 云服务器 / Mac mini 物理机），大幅降低 ChatGPT / Claude / Gemini / Grok 订阅充值与 API 号池直连风控率。 | [前往选购美国原生住宅 IP →](https://www.nodemach.com/welcome?vcd=3a52ba6d) |
+
 ### 一键受控部署（支持 Ed25519 供应链验签）
 ```bash
 curl -fsSLO https://lic.nexastore.cn/license/install.sh
@@ -223,21 +248,25 @@ sudo bash ./install.sh \
 
 ## English Summary
 
-**Nexa API** is an independent enterprise AI model aggregation gateway available both as an online cloud gateway (**`v1.0.225`** at [sub.nexastore.cn](https://sub.nexastore.cn)) and as a self-hosted commercial edition (**`v1.0.223`**, `nexa-api-commercial`).
+**Nexa API** is an independent enterprise AI model aggregation gateway available both as an online cloud gateway ([sub.nexastore.cn](https://sub.nexastore.cn)) and as a self-hosted commercial edition (`nexa-api-commercial`), both aligned on **`v1.0.231`**.
 
-### Highlights (`v1.0.225` / Commercial `v1.0.223`)
+### Nexa Product Ecosystem
+1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.231`), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
+2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
+3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
+4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, xAI Grok, and Telegram Premium (GiftPass).
+
+### Highlights (`v1.0.231`)
+- **API Key Rate-Cap Shield & Transparent Model Plaza (`v1.0.227`)**: Per-key `max_rate_multiplier` blocks over-budget HTTP, Responses WebSocket, and image requests in memory with zero upstream calls (`HTTP 403 price_cap_exceeded`) and zero mischarge; Model Plaza displays raw 1x official prices, explicitly flags temporary premium multipliers, and adds a "Hide Premium Models" toggle.
+- **Profit-Buffer / Tiered Auto-Pricing, Auto-Hide Outliers & Outbound Webhooks (`v1.0.227`)**: `nexa_group_auto_rate` adds profit-buffer fixed pricing with floor protection, cost-tiered markups, lock-free hysteresis auto-hiding for outlier premium models, and outbound Webhook alerts (Generic / Feishu / DingTalk / WeCom / Telegram / Bark).
+- **Zero-Mischarge Streaming & Disconnect Hardening (`v1.0.231`)**: Hardened 0-usage disconnects and early client cancellations (`499`) across OpenAI, Anthropic, Gemini, Grok, Responses WebSocket, and streaming image generation; Anthropic passthrough preserves mid-stream observed usage/status codes (`529`), supports pre-first-frame failover, excludes internal reconciliation placeholders from ops/billing metrics, and adds group health probe concurrency locks.
 - **Unified Multi-Protocol Gateway & 14 Model Providers**: One API key (`sk-your-api-key`) for OpenAI (`/v1/chat/completions`, `/v1/responses` with WSv2, `/v1/images`), Anthropic (`/v1/messages`, including full **Claude Opus 5.6 / Sonnet 5.6** support & `reasoning_details` signed thinking round-trip), and Gemini (`/v1beta`), ready out of the box for Claude Code, Codex CLI, Cursor, Windsurf, OpenCode, Python SDK, and cURL.
 - **Nexa Spatial OS & 1:1 Platform Swimlane Topology**: Distraction-free spatial desktop UI with floating Liquid Glass Dock, **`⌘K` Command Palette**, **`⌘J` AI Ops Copilot** (Human-in-the-Loop Diff confirmation), and 1:1 orthogonal glowing swimlane routing topology with real-time telemetry HUD.
 - **Keyless Official Channel & AutoGuard Margin Protection**: Self-hosted instances connect to official upstreams keylessly via their commercial license lease, with zero-fee bidirectional Compute Wallet transfers between the main portal and self-hosted wallet; service-scoped `in_pool` filtering, bidirectional `auto_guard_models` margin floors, sub-second spillover cost feedback, and locked per-image pricing prevent upstream rate inversion.
 - **End-to-End Self-Service E-Invoicing & OAuth2**: Supports per-order and consolidated post-purchase electronic invoicing, zero-config official proxy invoicing for commercial editions, automatic fee refunds on terminal failures, and optional **Google / GitHub OAuth2** single-click login.
 - **Built-in Infinite Canvas with 3 Storage Engines**: Same-root subdomain HTTPS & 45s one-time SSO login, non-blocking multi-batch async generation queue, and zero-downtime `DynamicStore` hot-switching across **Local Disk / Host Mount**, **S3-Compatible Storage**, and **Google Drive (30TB)** with cross-engine seamless reads.
 - **Trial & Zero-Trust Self-Hosted Licensing**: Low-cost CNY 5 = US$5 trial credit cards and self-hosted commercial licenses (**CNY 29.9/month**, single-device activation, unlimited reinstall/domain rebind, first-device lock for trial keys) at [nexastore.cn](https://nexastore.cn). Zero `docker.sock` container isolation, Ed25519-verified Web UI upgrades with Step-Up TOTP, and 6 native direct-settlement payment channels.
-
-### Nexa Product Ecosystem
-1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (online gateway `v1.0.225` / self-hosted commercial edition `v1.0.223`), live Model Plaza (from 0.1x official rates), and zero-trust self-hosted commercial distribution.
-2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
-3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
-4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, xAI Grok, and Telegram Premium (GiftPass).
+- **Recommended Self-Hosting & US Residential IP Infrastructure**: Deploy `nexa-api-commercial` or low-risk US native ISP residential IP gateways on **[NodeMach Cloud VPS & Native Residential IP](https://www.nodemach.com/welcome?vcd=3a52ba6d)** (KVM + NVMe, 1Gbps CN2 GIA in Fremont, Alipay & USDT). **Evergreen benefits**: standing **20% OFF on 1-year plans** (e.g., `CN2 GIA Lite` at `$95.90/yr`), **25% OFF on 2-year plans**, and automatic **5% TRC20 USDT cashback**. **Limited-time promo (valid through 2027-02-01)**: stack promo code **`NEWYEAR2027`** for **36% OFF on 1-year plans** (`CN2 GIA Lite` at **`$76.72/yr`**) or **40% OFF on 2-year plans** (*automatically reverts to standing annual discounts and current site-wide offers after expiry*).
 
 - **Public Product Hub**: This repository intentionally hosts product documentation, screenshots, verifiable release checksums, changelogs, and issue tracking only — no proprietary source code is published here.
 
