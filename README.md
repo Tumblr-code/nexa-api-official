@@ -245,7 +245,7 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 | **Nexa API** | 多模型 API 网关与私有化部署 | [在线网关](https://sub.nexastore.cn) · [授权中心](https://lic.nexastore.cn) |
 | **Nexa Store** | 额度、授权与 AI 会员商城 | [网页版](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) |
 | **Nexa Canvas** | 4K 生图、改图与节点画布 | [打开画布](https://canvas.nexastore.cn) |
-| **会员直充** | 官方 AI 会员直充与兑换 | [ChatGPT](https://openai.nexastore.cn) · [Gemini](https://gemini.nexastore.cn) · [Grok](https://grok.nexastore.cn) · [Telegram Premium](https://premium.nexastore.cn) |
+| **会员直充** | 官方 AI 会员直充与兑换 | [ChatGPT](https://openai.nexastore.cn) · [Gemini](https://gemini.nexastore.cn) · [Grok](https://grok.nexastore.cn) |
 
 <details>
 <summary><b>各产品详细介绍</b></summary>
@@ -255,7 +255,7 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 | **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新 **`v1.0.236`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
 | **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
 | **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
-| **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充、xAI Grok 直充与 Telegram Premium 兑换（GiftPass），提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
+| **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充与 xAI Grok 直充，提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 </details>
 
@@ -359,7 +359,7 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.236`), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
 2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
 3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
-4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, xAI Grok, and Telegram Premium (GiftPass).
+4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, and xAI Grok.
 
 #### Highlights (`v1.0.236`)
 - **More Accurate Group Latency & Card-Based Pages (`v1.0.236`)**: Group monitoring now shows the 24-hour median latency, so a few slow requests no longer skew it. API key, billing, group status, profile, USDT top-up, support, download, and admin IP ban pages now use the same card grid as the dashboard. Features and data are unchanged.
