@@ -2,11 +2,11 @@
 
 # Nexa API
 
-**企业级多模型 AI API 网关 · 官方在线云网关 & 商业私有化独立部署版（`v1.0.232`）**
+**企业级多模型 AI API 网关 · 官方在线云网关 & 商业私有化独立部署版（`v1.0.236`）**
 
 *One Unified API Key for Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen & 4K Image Generation*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.232-1D1D1F?style=flat-square)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Release-v1.0.236-1D1D1F?style=flat-square)](./CHANGELOG.md)
 [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn)
 [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn)
 [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
@@ -19,7 +19,7 @@
 
 > **重要说明**：本仓库为 **Nexa API 官方公开产品门面与文档发布仓库（Public Showcase & Release Hub）**，用于集中提供 Nexa 旗下官方产品总览、Nexa API 功能全景、真实操作画面、体验卡活动说明、客户侧私有化部署手册、公开 Ed25519 供应链校验清单、版本更新记录与 Issues 反馈入口，**不包含任何前后端核心业务源码**。
 >
-> **当前发行基线**：官方在线云网关 **[sub.nexastore.cn](https://sub.nexastore.cn)** 与商业私有化授权独立部署版（`nexa-api-commercial`）当前稳定基线均为 **`v1.0.232`**，双线同源持续热更。
+> **当前发行基线**：官方在线云网关 **[sub.nexastore.cn](https://sub.nexastore.cn)** 与商业私有化授权独立部署版（`nexa-api-commercial`）当前稳定基线均为 **`v1.0.236`**，双线同源持续热更。
 
 ---
 
@@ -29,15 +29,18 @@
 
 | 品牌产品 | 官方入口 | 核心定位与关键能力 |
 |---|---|---|
-| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新 **`v1.0.232`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
+| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新 **`v1.0.236`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
 | **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
 | **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
 | **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充、xAI Grok 直充与 Telegram Premium 兑换（GiftPass），提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 ---
 
-## 最新更新与核心发布亮点（v1.0.232）
+## 最新更新与核心发布亮点（v1.0.236）
 
+- **分组监控延迟更准确 & 用户页面卡片式布局**（`v1.0.236`）：
+  - 分组监控的「响应延迟」改为 24 小时中位数，不再被个别慢请求带偏；没有延迟数据时会直接标明。
+  - API 密钥、账单、分组状态、个人资料、USDT 充值、客服与下载页面，以及后台 IP 封禁页面，改为与仪表盘一致的卡片网格；仅影响显示，功能和数据不变。
 - **退款改为人工登记（升级前请留意）**（`v1.0.232`）：
   - 系统不再自动向支付渠道发起退款。管理员需先在支付渠道商户后台或线下完成退款，再回系统登记结案。
   - 仍在调用旧版管理员退款接口（未传 `action` 参数）的脚本或第三方系统，升级后会收到 `400`（`AUTO_REFUND_DISABLED`），请先调整再升级。
@@ -254,15 +257,16 @@ sudo bash ./install.sh \
 
 ## English Summary
 
-**Nexa API** is an independent enterprise AI model aggregation gateway available both as an online cloud gateway ([sub.nexastore.cn](https://sub.nexastore.cn)) and as a self-hosted commercial edition (`nexa-api-commercial`), both aligned on **`v1.0.232`**.
+**Nexa API** is an independent enterprise AI model aggregation gateway available both as an online cloud gateway ([sub.nexastore.cn](https://sub.nexastore.cn)) and as a self-hosted commercial edition (`nexa-api-commercial`), both aligned on **`v1.0.236`**.
 
 ### Nexa Product Ecosystem
-1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.232`), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
+1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.236`), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
 2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
 3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
 4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn) · [premium.nexastore.cn](https://premium.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, xAI Grok, and Telegram Premium (GiftPass).
 
-### Highlights (`v1.0.232`)
+### Highlights (`v1.0.236`)
+- **More Accurate Group Latency & Card-Based Pages (`v1.0.236`)**: Group monitoring now shows the 24-hour median latency, so a few slow requests no longer skew it. API key, billing, group status, profile, USDT top-up, support, download, and admin IP ban pages now use the same card grid as the dashboard. Features and data are unchanged.
 - **Manual Refund Registration — Review Before Upgrading (`v1.0.232`)**: Nexa API no longer sends refunds to payment providers automatically. Complete the refund in the provider's merchant console or offline, then register it in Nexa API. Scripts that call the old admin refund endpoint without `action` now receive `400` (`AUTO_REFUND_DISABLED`).
 - **Empty-Response Failover, Canvas Storage Checks & Alert Redaction (`v1.0.232`)**: Successful but empty upstream responses switch to another available account before any content is sent. Canvas storage directories are validated more strictly and interrupted migrations can be retried safely. Alert errors and logs no longer include secrets.
 - **API Key Rate-Cap Shield & Transparent Model Plaza (`v1.0.227`)**: Per-key `max_rate_multiplier` blocks over-budget HTTP, Responses WebSocket, and image requests in memory with zero upstream calls (`HTTP 403 price_cap_exceeded`) and zero mischarge; Model Plaza displays raw 1x official prices, explicitly flags temporary premium multipliers, and adds a "Hide Premium Models" toggle.
