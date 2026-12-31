@@ -6,7 +6,7 @@
 
 *One unified API key for Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen & 4K image generation.*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.239-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
+[![Version](https://img.shields.io/badge/Release-v1.0.243-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
 
 **[在线控制台](https://sub.nexastore.cn)** · **[模型与价格](https://sub.nexastore.cn/model-plaza)** · **[购买额度与授权](https://nexastore.cn)** · **[部署手册](./docs/SELF_HOSTED_GUIDE.md)** · **[更新日志](./CHANGELOG.md)** · **[问题反馈](https://github.com/Tumblr-code/nexa-api-official/issues)** · **[English](#english)**
 
@@ -252,18 +252,19 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 
 | 品牌产品 | 官方入口 | 核心定位与关键能力 |
 |---|---|---|
-| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新 **`v1.0.239`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
+| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新稳定版均为 **`v1.0.243`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
 | **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
 | **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
 | **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充与 xAI Grok 直充，提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 </details>
 
-## 最新版本 `v1.0.239`
+## 最新版本 `v1.0.243`（在线云网关 & 商业独立版同步）
 
-- **计费与上限更精准**：完善 WebSocket 多轮会话、生图/视频在途额度与断流排空保护，API Key 倍率上限同步计入推理强度倍率。
-- **路由与设置更顺手**：渠道同步完整保留分组稳价与阶梯加价策略，后台 SMTP 配置独立可调，关闭 2FA 新增 6 位动态码二次确认。
-- **窄屏与升级更稳妥**：优化手机端卡片表格滚动、筛选换行与中英文双语细节，强化镜像清理与带库回滚前置备份校验。
+- **默认分组说明自动更新与三处一致**（`v1.0.243`）：升级完成或调整分组售价、每张生图价格、可用模型后自动刷新系统默认分组说明（不再残留旧倍率文字，生图价格按本站当前单张定价实时展示），确保后台分组卡片、用户选择分组与模型广场三处一致，且保留管理员手写说明与专属分组。
+- **分组可用率显示修复与同步设置简化**（`v1.0.243`）：修复后台分组 24 小时可用率百分比显示偏差（如 `100.0%`、`98.5%`）；自动同步时保持已设置的单张生图最高价格不变，并将后台不常用的高级设置默认折叠收起、按线路实际启用或暂停状态标注。
+- **路由同步与凭证检测更稳**（`v1.0.242` 在线云网关）：自动识别上游默认筛选参数以减少无变更重复同步，遇到临时限流、服务繁忙或超时时保留现有可用渠道凭证并延长异常确认时间，防止网络波动引发误替换。
+- **额度与生图预检更合理**（`v1.0.241`）：无并发请求时不再因最大输出保守预估提前拦截未耗尽的 API Key，生图按 `1K / 2K / 4K` 实际尺寸预估余额，WebSocket 多轮会话按轮次重新预估并及时释放已结算预留。
 
 > [!IMPORTANT]
 > 从 `v1.0.239` 起，关闭双因素认证（2FA）需同时输入登录密码与当前 6 位动态验证码；从 `v1.0.232` 起，退款改为人工登记，使用旧版退款接口的脚本请先调整再升级。
@@ -271,6 +272,13 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 <details>
 <summary><b>查看近期版本的全部亮点</b></summary>
 
+- **分组可用率百分比显示修复、默认分组说明自动更新统一 & 生图价格上限保护**（`v1.0.243`）：
+  - 后台分组监控与列表中的 24 小时可用率统一按正常百分比展示（如 `100.0%`、`98.5%`）；系统默认分组说明在升级启动及调整分组售价、每张生图价格或可用模型后自动刷新（生图价格按本站当前单张定价展示，后台分组卡片、用户选择分组与模型广场三处一致），采用条件对比局部更新保护并发改价、管理员手写说明与专属分组；自动同步保持单张生图最高价格不变，并默认折叠收起不常用的高级设置。
+- **动态路由配置比对与上游渠道凭证健康检测优化**（`v1.0.242` · 仅在线云网关）：
+  - 自动识别上游默认筛选参数，避免配置无实际变化时触发多余同步与重复更新记录；遇到上游临时限流、服务繁忙或网络超时等不确定状态时保留现有可用凭证，并将缺失淘汰确认时间延长至至少 3 分钟且连续多次核实。
+- **密钥额度与生图尺寸预检优化、高峰时段动态价格同步 & 收款回调兼容**（`v1.0.241`）：
+  - 单飞请求不再因最大输出保守预估提前拒绝仍有余额的 API Key，并发/预估不足与「额度已用完」明确区分；图像生成按实际请求尺寸（`1K / 2K / 4K`）精准预估余额，Responses WebSocket 多轮会话按轮次动态重估并释放已结算轮次预留。
+  - 优化高峰时段动态价格同步，减少不必要的重复查询，提升渠道同步稳定性；完善个人微信回调附加字段兼容及通知邮件小时配额控制。
 - **多协议计费精准度、动态跟价稳定性、2FA 安全升级 & 移动端双语优化**（`v1.0.239`）：
   - 完善 Responses WebSocket 多轮额度预检、生图/异步视频在途预占与流式断连排空保护；API Key `max_rate_multiplier` 同步计入 `reasoning_effort` 倍率，多链 USDT 充值与 CSV 导出进一步加固。
   - 聚合渠道同步完整保留分组利润垫稳价、阶梯加价与单模型溢价隐藏规则，单模型护栏变更支持响应头秒级重探；后台 SMTP 发信配置不再受邮箱验证开关隐藏，关闭 2FA 强制校验 6 位动态码，窄屏表格排版与带库回滚备份预检同步升级。
@@ -349,7 +357,7 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 
 ## English
 
-**Nexa API** is an enterprise AI model gateway. Use it online at [sub.nexastore.cn](https://sub.nexastore.cn), or run the self-hosted commercial edition on your own Linux server. Current release: **`v1.0.239`**.
+**Nexa API** is an enterprise AI model gateway. Use it online at [sub.nexastore.cn](https://sub.nexastore.cn), or run the self-hosted commercial edition on your own Linux server. Current release: **`v1.0.243`** (online gateway & self-hosted commercial edition).
 
 - **One key, native protocols**: OpenAI, Anthropic and Gemini APIs, with support for 14 model providers.
 - **Works with your tools**: Claude Code, Codex CLI, Cursor, Windsurf, OpenCode, Python SDK and cURL.
@@ -360,12 +368,15 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 <summary><b>Products and full highlights</b></summary>
 
 #### Nexa Product Ecosystem
-1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.239`), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
+1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.243` online & commercial), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
 2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
 3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
 4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, and xAI Grok.
 
-#### Highlights (`v1.0.239`)
+#### Highlights (`v1.0.243`)
+- **24h Uptime Percentage Fix, Unified Default Group Descriptions & Per-Image Price Cap Preservation (`v1.0.243`)**: Group monitoring now displays 24-hour uptime accurately as a percentage (e.g., `100.0%`, `98.5%`). Default system group descriptions refresh automatically on startup and after local rate, per-image price, or model changes—displaying local per-image pricing consistently across admin group cards, user group selection, and Model Plaza while using conditional partial updates to preserve concurrent price edits, custom admin descriptions, and exclusive groups. Upstream sync settings keep configured per-image price caps intact and fold advanced options by default with live active/paused status labels.
+- **Dynamic Routing Filter Diffing & Upstream Credential Health Protection (`v1.0.242`, Online Gateway)**: Recognizes upstream default filter fields to eliminate redundant syncs and duplicate update logs when routing rules are unchanged, preserves active upstream channel credentials across transient rate limits, 5xx errors, or network timeouts, and extends missing-credential eviction confirmation to at least 3 minutes across multiple checks.
+- **Key Quota & Size-Aware Image Preflight, Peak-Hour Price Sync & Callback Compatibility (`v1.0.241`)**: Single-flight requests on quota-limited API keys are no longer rejected early by worst-case output token estimates, with distinct `429` error messages separating concurrent/estimated insufficiency from actual quota exhaustion. Image generation preflight estimates now match the requested `1K / 2K / 4K` size tier, Responses WebSocket sessions re-estimate and release reservations per turn, peak-hour dynamic price synchronization reduces redundant queries and improves channel sync stability, personal WeChat callbacks tolerate auxiliary text/timestamp template differences, and per-user notification email hourly quotas are enforced.
 - **Multi-Protocol Billing Precision, Auto-Pricing Stability, 2FA Hardening & Mobile Polish (`v1.0.239`)**: Hardened Responses WebSocket multi-turn quota checks, in-flight media reservations, stream disconnect draining, and `reasoning_effort`-aware key rate caps. Syncing channels now preserves group profit-buffer, tiered markup, and outlier-hide rules with sub-second header-driven re-probing. Disabling 2FA now requires a 6-digit TOTP code alongside the password, SMTP settings remain accessible independently of registration email verification, and mobile table scrolling, bilingual UI labels, release pruning, and rollback backup prechecks are improved.
 - **More Accurate Group Latency & Card-Based Pages (`v1.0.236`)**: Group monitoring now shows the 24-hour median latency, so a few slow requests no longer skew it. API key, billing, group status, profile, USDT top-up, support, download, and admin IP ban pages now use the same card grid as the dashboard. Features and data are unchanged.
 - **Manual Refund Registration — Review Before Upgrading (`v1.0.232`)**: Nexa API no longer sends refunds to payment providers automatically. Complete the refund in the provider's merchant console or offline, then register it in Nexa API. Scripts that call the old admin refund endpoint without `action` now receive `400` (`AUTO_REFUND_DISABLED`).
