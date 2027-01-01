@@ -6,7 +6,7 @@
 
 *One unified API key for Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen & 4K image generation.*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.248-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
+[![Version](https://img.shields.io/badge/Release-v1.0.249-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
 
 **[在线控制台](https://sub.nexastore.cn)** · **[模型与价格](https://sub.nexastore.cn/model-plaza)** · **[购买额度与授权](https://nexastore.cn)** · **[部署手册](./docs/SELF_HOSTED_GUIDE.md)** · **[更新日志](./CHANGELOG.md)** · **[问题反馈](https://github.com/Tumblr-code/nexa-api-official/issues)** · **[English](#english)**
 
@@ -252,15 +252,16 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 
 | 品牌产品 | 官方入口 | 核心定位与关键能力 |
 |---|---|---|
-| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新稳定版均为 **`v1.0.248`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
+| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新稳定版均为 **`v1.0.249`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
 | **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
 | **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
 | **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充与 xAI Grok 直充，提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 </details>
 
-## 最新版本 `v1.0.248`（在线云网关 & 商业独立版同步）
+## 最新版本 `v1.0.249`（在线云网关 & 商业独立版同步）
 
+- **画布提示更清楚**（`v1.0.249`）：对话内容或附件超过模型上限时，直接给出中文处理办法。
 - **长时间思考不再断线**（`v1.0.248`）：模型长时间思考、暂时没有输出时持续发送保活信号，减少客户端等待过久而断开。
 - **对话与画布体验优化**（`v1.0.248`）：回答可导出为 Word / Excel / Markdown / 纯文本，附件支持更多格式；画布首次打开的下载量减少约一半，失败时显示可复制的状态码与请求编号。
 - **商业版增量同步与首页推广位**（`v1.0.248`）：官方渠道同步默认只处理已勾选线路并保留站长自定义设置；新增可自定义的首页推广卡片，默认关闭。
