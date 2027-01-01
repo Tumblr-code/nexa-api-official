@@ -10,6 +10,8 @@
 
 **[在线控制台](https://sub.nexastore.cn)** · **[模型与价格](https://sub.nexastore.cn/model-plaza)** · **[购买额度与授权](https://nexastore.cn)** · **[部署手册](./docs/SELF_HOSTED_GUIDE.md)** · **[更新日志](./CHANGELOG.md)** · **[问题反馈](https://github.com/Tumblr-code/nexa-api-official/issues)** · **[English](#english)**
 
+[![QQ 交流群](https://img.shields.io/badge/QQ%20%E4%BA%A4%E6%B5%81%E7%BE%A4-946079934-0A84FF?style=flat-square)](https://qm.qq.com/q/kc41tj4lbi) [![Telegram 频道](https://img.shields.io/badge/Telegram%20%E9%A2%91%E9%81%93-@NexaStoreChannel-26A5E4?style=flat-square)](https://t.me/NexaStoreChannel)
+
 </div>
 
 ## 为什么选择 Nexa API
@@ -369,6 +371,8 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 - **Transparent pricing**: from 0.1x official rates, with a rate cap you can set per API key.
 - **Trial and self-hosting**: CNY 5 = US$5 trial credit, or a self-hosted license at CNY 29.9/month, both at [nexastore.cn](https://nexastore.cn).
 
+**Community:** [Telegram channel @NexaStoreChannel](https://t.me/NexaStoreChannel) · [QQ group 946079934](https://qm.qq.com/q/kc41tj4lbi)
+
 <details>
 <summary><b>Products and full highlights</b></summary>
 
@@ -402,6 +406,8 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 ---
 
 <div align="center">
+
+**交流与通知**：QQ 交流群 [946079934](https://qm.qq.com/q/kc41tj4lbi) · Telegram 频道 [@NexaStoreChannel](https://t.me/NexaStoreChannel)
 
 本仓库用于发布产品介绍、部署手册、更新日志与问题反馈，不包含业务源码。
 
