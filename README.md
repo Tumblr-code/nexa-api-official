@@ -6,7 +6,7 @@
 
 *One unified API key for Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen & 4K image generation.*
 
-[![Version](https://img.shields.io/badge/Release-v1.0.252-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
+[![Version](https://img.shields.io/badge/Release-v1.0.253-1D1D1F?style=flat-square)](./CHANGELOG.md) [![Online Portal](https://img.shields.io/badge/Online%20Gateway-sub.nexastore.cn-1D1D1F?style=flat-square)](https://sub.nexastore.cn) [![Store & Trial](https://img.shields.io/badge/Store%20%26%20Trial-nexastore.cn-248A3D?style=flat-square)](https://nexastore.cn) [![Supply Chain](https://img.shields.io/badge/Verify-Ed25519%20%2B%20SHA256-3A3A3C?style=flat-square)](https://lic.nexastore.cn/license/release.json)
 
 **[在线控制台](https://sub.nexastore.cn)** · **[模型与价格](https://sub.nexastore.cn/model-plaza)** · **[购买额度与授权](https://nexastore.cn)** · **[部署手册](./docs/SELF_HOSTED_GUIDE.md)** · **[更新日志](./CHANGELOG.md)** · **[问题反馈](https://github.com/Tumblr-code/nexa-api-official/issues)** · **[English](#english)**
 
@@ -254,15 +254,16 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 
 | 品牌产品 | 官方入口 | 核心定位与关键能力 |
 |---|---|---|
-| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新稳定版均为 **`v1.0.252`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
+| **Nexa API** | [sub.nexastore.cn](https://sub.nexastore.cn)<br>[lic.nexastore.cn](https://lic.nexastore.cn)（商业授权中心） | **企业级多模型 AI API 聚合网关 & 商业私有化独立部署系统**。官方在线云网关与商业私有化独立部署版最新稳定版均为 **`v1.0.253`**，提供覆盖 14 大主流平台的实时模型广场（0.1x 起透明原价展示）、API Key 级倍率上限保护盾、AutoGuard 动态保利路由、三段式零信任单容器部署与 Ed25519 供应链验签体系。 |
 | **Nexa Store 官方数字商城** | [nexastore.cn](https://nexastore.cn)<br>[iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA) | **官方算力与 AI 数字权益自助发卡商城**。提供 Nexa API 测试体验卡/额度卡、商业私有化部署授权与 AI 数字订阅多规格 SKU；支持钱包余额 / 微信 / 多链 USDT 零私钥直付、加密秒级发卡、满额自助开具电子税务发票，并提供面向顾客的原生 SwiftUI iPhone 客户端。 |
 | **Nexa Canvas 无限画布** | [canvas.nexastore.cn](https://canvas.nexastore.cn)<br>（商业独立版同步白标内置） | **多模态 AI 4K 视觉创作与节点流工作台**。支持 4K 生图、参考图精修、推理思考强度切换、全格式文件多模态对话与全局非阻塞多批次异步后台生图队列；与 Nexa 账号通过 45 秒一次性票据 SSO 免登互通，支持多存储引擎与跨端云同步。 |
 | **官方 AI 会员直充与兑换门户矩阵** | [openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn)<br>[grok.nexastore.cn](https://grok.nexastore.cn) | **官方自动化会员直充与 CDK 兑换履约体系**。分别覆盖 ChatGPT Plus / Pro 直充、Google Gemini 直充与 xAI Grok 直充，提供 Web 门户与 Telegram Bot 双入口自助核验、排队履约与状态追踪。 |
 
 </details>
 
-## 最新版本 `v1.0.252`（在线云网关 & 商业独立版同步）
+## 最新版本 `v1.0.253`（在线云网关 & 商业独立版同步）
 
+- **付款与发票更可靠、断线计费更准确、英文界面补齐**（`v1.0.253`）：取消订单时如果已经付款会明确提示，申请退款期间不会误作废发票；客户中途断开时按已生成内容结算；密钥停用后长连接下一轮对话立即生效；Gemini 流式思考与工具调用兼容性提升；后台页面完整支持中英文切换，手机操作更顺手，用量导出显示进度并可取消。
 - **付款更稳妥、计费更准确、减少误拦和误断流**（`v1.0.252`）：订单过期后才到账的付款会标记为“已收到付款，待核实”，避免重复付款；余额预估更合理，额度不足时说明剩余额度和本次预估；修复 Gemini 偶尔漏字、非流式回复丢内容的问题，上游仍在响应或客户网络较慢时不再过早断开；没有产生内容的失败请求不收费。
 - **计费更稳、流式更可靠、界面与小屏优化**（`v1.0.251`）：人工退款与后台余额调整自动扣除在途预留，多尺寸生图按各尺寸实际张数分别计价，延迟支付回调自动补齐更稳妥；流式对话遇繁忙或空响应会在首包前自动换线重试，多轮 WebSocket 断连按实际已生成内容结算并每轮同步分组与授权状态；退出登录自动清空助手对话与缓存，补齐英文翻译与手机窄屏适配，旧款桌面客户端已下线，下载中心统一保留 Nexa Store 与 Nexa Canvas。
 
@@ -367,7 +368,7 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 
 ## English
 
-**Nexa API** is an enterprise AI model gateway. Use it online at [sub.nexastore.cn](https://sub.nexastore.cn), or run the self-hosted commercial edition on your own Linux server. Current release: **`v1.0.252`** (online gateway & self-hosted commercial edition).
+**Nexa API** is an enterprise AI model gateway. Use it online at [sub.nexastore.cn](https://sub.nexastore.cn), or run the self-hosted commercial edition on your own Linux server. Current release: **`v1.0.253`** (online gateway & self-hosted commercial edition).
 
 - **One key, native protocols**: OpenAI, Anthropic and Gemini APIs, with support for 14 model providers.
 - **Works with your tools**: Claude Code, Codex CLI, Cursor, Windsurf, OpenCode, Python SDK and cURL.
@@ -380,12 +381,13 @@ Docker 容器: nexa-api-commercial (UID/GID 1000:1000 · 零 docker.sock 挂载)
 <summary><b>Products and full highlights</b></summary>
 
 #### Nexa Product Ecosystem
-1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.252` online & commercial), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
+1. **Nexa API** ([sub.nexastore.cn](https://sub.nexastore.cn) · [lic.nexastore.cn](https://lic.nexastore.cn)): Enterprise multi-model AI API aggregation gateway (`v1.0.253` online & commercial), transparent live Model Plaza (from 0.1x official rates), per-key `max_rate_multiplier` protection, and zero-trust self-hosted commercial distribution.
 2. **Nexa Store** ([nexastore.cn](https://nexastore.cn) · [iPhone TestFlight](https://testflight.apple.com/join/2Wuv8URA)): Official digital storefront for compute credit cards, self-hosted licenses, and AI subscriptions with wallet/WeChat/multi-chain zero-private-key USDT checkout, instant encrypted key delivery, self-service tax invoicing, and a native SwiftUI iPhone app for customers.
 3. **Nexa Canvas** ([canvas.nexastore.cn](https://canvas.nexastore.cn)): Infinite AI 4K image generation, reference editing, multimodal chat, and node-flow creative studio with 45s SSO login, async batch queues, and cloud sync (also white-labeled inside commercial editions).
 4. **Official AI Top-Up & Redemption Portals** ([openai.nexastore.cn](https://openai.nexastore.cn) · [gemini.nexastore.cn](https://gemini.nexastore.cn) · [grok.nexastore.cn](https://grok.nexastore.cn)): Automated CDK redemption and Web / Telegram Bot dual-entry fulfillment for ChatGPT Plus/Pro, Google Gemini, and xAI Grok.
 
-#### Highlights (`v1.0.252`)
+#### Highlights (`v1.0.253`)
+- **More Reliable Payments & Invoices, Accurate Billing on Disconnect, Full English UI (`v1.0.253`)**: Cancelling an order that is already paid now shows a clear notice, and invoices are no longer voided while a refund is being requested; interrupted requests are billed for what was actually generated; disabled keys take effect on the next turn of a long-lived connection; better Gemini thinking and tool-call compatibility; admin pages fully support English, with smoother mobile use and cancellable usage exports.
 - **Safer Late Payments, Accurate Billing & Fewer Dropped Streams (`v1.0.252`)**: Payments that arrive after an order expires are marked as received and pending review; balance estimates are more realistic, with clearer messages when funds are insufficient; fixed occasional missing text in Gemini replies; streams are no longer cut early while the upstream is still responding or the client is slow; failed requests with no output are not charged.
 - **Safer Billing, Resilient Streaming, UI/i18n Polish & Legacy Client Retirement (`v1.0.251`)**: Manual refunds and admin balance adjustments now account for in-flight reserved funds to prevent negative balances; multi-size image requests are billed per actual image count at each size tier; delayed payment callbacks reconcile more reliably. Streaming failover across Gemini, Claude, and OpenAI-compatible routes retries before the first valid chunk on upstream busy or empty responses, while multi-turn WebSocket sessions settle generated output on mid-session disconnects and refresh group/license state each turn. Logging out or switching accounts clears assistant chat and local caches; admin actions add double-click and load-error guards; English translations and narrow mobile layouts are improved; the legacy desktop client has been retired, leaving Nexa Store and Nexa Canvas in the download center and guides.
 - **24h Uptime Percentage Fix, Unified Default Group Descriptions & Per-Image Price Cap Preservation (`v1.0.243`)**: Group monitoring now displays 24-hour uptime accurately as a percentage (e.g., `100.0%`, `98.5%`). Default system group descriptions refresh automatically on startup and after local rate, per-image price, or model changes—displaying local per-image pricing consistently across admin group cards, user group selection, and Model Plaza while using conditional partial updates to preserve concurrent price edits, custom admin descriptions, and exclusive groups. Upstream sync settings keep configured per-image price caps intact and fold advanced options by default with live active/paused status labels.
